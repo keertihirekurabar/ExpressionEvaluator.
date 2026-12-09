@@ -8,8 +8,7 @@ EXPRESSION EVALUATOR WITH RECOVERY
 - Programming Language: Java
 - Project Statement Number: 63
 
-2. Project Instructions
-
+2. Project instructions 
 1. Develop the project using Java programming language.
 2. Apply Object-Oriented Programming concepts.
 3. Divide the application into appropriate classes and methods.
@@ -23,7 +22,7 @@ EXPRESSION EVALUATOR WITH RECOVERY
 11. Upload the complete source code to a public GitHub repository.
 12. Maintain meaningful commit messages.
 13. Ensure both team members contribute using their own GitHub accounts.
-14. Include the project documentation and sample outputs.
+14. Include project documentation and sample outputs.
 15. Share the GitHub repository link with the instructor.
 
 3. Problem Statement – No. 63
