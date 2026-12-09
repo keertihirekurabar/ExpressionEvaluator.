@@ -8,7 +8,8 @@ EXPRESSION EVALUATOR WITH RECOVERY
 - Programming Language: Java
 - Project Statement Number: 63
 
-2. Project instructions 
+2. Project instructions
+
 1. Develop the project using Java programming language.
 2. Apply Object-Oriented Programming concepts.
 3. Divide the application into appropriate classes and methods.
