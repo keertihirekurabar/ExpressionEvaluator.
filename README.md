@@ -4,7 +4,7 @@
 ## 1. Project Details
 - Course: Object Oriented Programming with Java
 - Course Code: 1BCS302
-- Project Type: Micro Project
+- Project Type: Micro Project1
 - Programming Language: Java
 
 ## 2. Problem Statement
