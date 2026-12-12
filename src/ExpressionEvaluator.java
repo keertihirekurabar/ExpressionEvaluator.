@@ -1,43 +1,34 @@
-
+// Jvdroid-main: 
 public class ExpressionEvaluator {
 
     public static double evaluate(String input) {
-
         String[] parts = input.trim().split("\\s+");
 
         if (parts.length != 3) {
             throw new IllegalArgumentException("Invalid expression!");
         }
 
-        double num1, num2;
+        double a, b;
 
         try {
-            num1 = Double.parseDouble(parts[0]);
-            num2 = Double.parseDouble(parts[2]);
+            a = Double.parseDouble(parts[0]);
+            b = Double.parseDouble(parts[2]);
         } catch (NumberFormatException e) {
             throw new IllegalArgumentException("Invalid number!");
         }
 
-        String operator = parts[1];
-
-        switch (operator) {
+        switch (parts[1]) {
             case "+":
-                return num1 + num2;
-
+                return a + b;
             case "-":
-                return num1 - num2;
-
+                return a - b;
             case "*":
-                return num1 * num2;
-
+                return a * b;
             case "/":
-                if (num2 == 0) {
-                    throw new ArithmeticException(
-                        "Division by zero is not allowed!"
-                    );
+                if (b == 0) {
+                    throw new ArithmeticException("Division by zero is not allowed!");
                 }
-                return num1 / num2;
-
+                return a / b;
             default:
                 throw new IllegalArgumentException("Invalid operator!");
         }
