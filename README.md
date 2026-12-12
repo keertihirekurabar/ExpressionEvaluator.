@@ -1,6 +1,6 @@
 EXPRESSION EVALUATOR WITH RECOVERY Project Details 
 
-Student Name: Keerti M Hirekurabar
+ Name: Keerti M Hirekurabar
 
 USN: 2BL25CS048
 
